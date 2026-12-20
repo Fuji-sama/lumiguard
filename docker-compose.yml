@@ -1,4 +1,3 @@
-# Skeleton - add services as each work package progresses.
 services:
   mosquitto:
     image: eclipse-mosquitto:2
@@ -8,6 +7,7 @@ services:
       - ./03_Simulation/fog/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
       - ./03_Simulation/fog/mosquitto/acl:/mosquitto/config/acl
       - ./03_Simulation/fog/mosquitto/passwd:/mosquitto/config/passwd
+      - mosquitto_data:/mosquitto/data
     restart: unless-stopped
 
   nodered:
@@ -19,7 +19,16 @@ services:
     depends_on:
       - mosquitto
 
-  # api:            # Cloud - FastAPI + SQLite (WP4/WP5)
-  # face_service:   # Fog - F7
-  # voice_service:  # Fog - F8
-  # inference:      # Fog - S2 scenario
+  api:
+    build: ./03_Simulation/cloud/api
+    ports:
+      - "8000:8000"
+    environment:
+      - API_TOKEN=${API_TOKEN}
+    volumes:
+      - api_data:/data
+    restart: unless-stopped
+
+volumes:
+  mosquitto_data:
+  api_data:
