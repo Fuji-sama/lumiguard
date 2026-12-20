@@ -1,0 +1,5 @@
+test 1: anonymous
+Error: The connection was refused
+test 2: edge -> fog
+{"ts":1797796136806,"event":"frappe"}
+test 3: edge tries the lock topic

@@ -1,0 +1,41 @@
+mosquitto-1  | 1797796061: Info: running mosquitto as user: mosquitto.
+mosquitto-1  | 1797796061: mosquitto version 2.1.4 starting
+mosquitto-1  | 1797796061: Config loaded from /mosquitto/config/mosquitto.conf.
+mosquitto-1  | 1797796061: Bridge support available.
+mosquitto-1  | 1797796061: Persistence support available.
+mosquitto-1  | 1797796061: TLS support available.
+mosquitto-1  | 1797796061: TLS-PSK support available.
+mosquitto-1  | 1797796061: Websockets support available.
+mosquitto-1  | 1797796061: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+mosquitto-1  | To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+mosquitto-1  | 
+mosquitto-1  | 1797796061: Warning: File /mosquitto/config/passwd owner is not mosquitto. Future versions will refuse to load this file.To fix this, use `chown mosquitto /mosquitto/config/passwd`.
+mosquitto-1  | 
+mosquitto-1  | 1797796061: Warning: File /mosquitto/config/passwd group is not mosquitto. Future versions will refuse to load this file.
+mosquitto-1  | 
+mosquitto-1  | 1797796061: Plugin builtin-security has registered to receive 'basic-auth' events.
+mosquitto-1  | 1797796061: Warning: File /mosquitto/config/acl has world readable permissions. Future versions will refuse to load this file.
+mosquitto-1  | To fix this, use `chmod 0700 /mosquitto/config/acl`.
+mosquitto-1  | 
+mosquitto-1  | 1797796061: Warning: File /mosquitto/config/acl owner is not mosquitto. Future versions will refuse to load this file.To fix this, use `chown mosquitto /mosquitto/config/acl`.
+mosquitto-1  | 
+mosquitto-1  | 1797796061: Warning: File /mosquitto/config/acl group is not mosquitto. Future versions will refuse to load this file.
+mosquitto-1  | 
+mosquitto-1  | 1797796061: Plugin builtin-security has registered to receive 'acl-check' events.
+mosquitto-1  | 1797796061: Opening ipv4 listen socket on port 1883.
+mosquitto-1  | 1797796061: Opening ipv6 listen socket on port 1883.
+mosquitto-1  | 1797796061: mosquitto version 2.1.4 running
+mosquitto-1  | 1797796131: New connection from ::1:43414 on port 1883.
+mosquitto-1  | 1797796131: Client auto-10DD55EE-AF66-B45D-22A3-D9E762D7E3D4 [::1:43414] disconnected: not authorised.
+mosquitto-1  | 1797796135: New connection from ::1:35256 on port 1883.
+mosquitto-1  | 1797796135: New client connected from ::1:35256 as auto-20071C86-5054-B6A1-0126-5BBFE839B753 (p4, c1, k60, u'fog').
+mosquitto-1  | 1797796137: New connection from ::1:35262 on port 1883.
+mosquitto-1  | 1797796137: New client connected from ::1:35262 as auto-C3466193-30B3-D44C-A109-763D4B404614 (p4, c1, k60, u'edge').
+mosquitto-1  | 1797796137: Client auto-C3466193-30B3-D44C-A109-763D4B404614 [::1:35262] disconnected: connection closed by client.
+mosquitto-1  | 1797796137: Client auto-20071C86-5054-B6A1-0126-5BBFE839B753 [::1:35256] disconnected.
+mosquitto-1  | 1797796137: New connection from ::1:35268 on port 1883.
+mosquitto-1  | 1797796137: New client connected from ::1:35268 as auto-6AE0F230-3256-4351-02B9-0EF262352487 (p4, c1, k60, u'fog').
+mosquitto-1  | 1797796138: New connection from ::1:35278 on port 1883.
+mosquitto-1  | 1797796138: New client connected from ::1:35278 as auto-5013BB58-38D1-A086-6BB4-8A854C4A521C (p4, c1, k60, u'edge').
+mosquitto-1  | 1797796138: Client auto-5013BB58-38D1-A086-6BB4-8A854C4A521C [::1:35278] disconnected: connection closed by client.
+mosquitto-1  | 1797796140: Client auto-6AE0F230-3256-4351-02B9-0EF262352487 [::1:35268] disconnected.
