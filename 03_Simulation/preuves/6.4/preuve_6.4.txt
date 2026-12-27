@@ -1,0 +1,21 @@
+===== PREUVE 6.4 - deploiement du modele =====
+
+== 1. Cloud : modele enregistre (API /api/modele/latest)
+{"version":"v1.0","couche":"edge","fichier":"model_rf.h","f1":0.9981,"taille_ko":11.63,"date":"2026-12-26","sha256":"4f0fed5b014d266f490d9d84a3a21725fdc0f5c53b400c832b65bc1a119ed757"}
+
+== 2. Fog : message conserve publie sur edge/commande/modele
+{"version": "v1.0", "couche": "edge", "fichier": "model_rf.h", "f1": 0.9981, "taille_ko": 11.63, "date": "2026-12-26", "sha256": "4f0fed5b014d266f490d9d84a3a21725fdc0f5c53b400c832b65bc1a119ed757", "url": "/api/modele/v1.0/fichier"}
+
+== 3. Journal du service model_deploy
+model_deploy-1  | [MODELE] surveille l'API
+model_deploy-1  | [MODELE] publie v1.0 (F1 0.9981) sur m2i2a/equipe04/edge/commande/modele
+
+== 4. Fichier du modele telecharge par l'API (debut)
+#ifndef LUMIGUARD_MODEL_RF_H
+#define LUMIGUARD_MODEL_RF_H
+
+#define RF_N_FEATURES 6
+#define RF_N_CLASSES 3
+#define RF_N_TREES 8
+
+static const float RF_MEAN[RF_N_FEATURES] = {0.748575f, 2.805574f, 3.880127f, 3.112698f, 0.072729f, 0.109274f};

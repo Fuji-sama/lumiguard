@@ -1,0 +1,145 @@
+{
+  "dataset": {
+    "total": 3600,
+    "train": 2520,
+    "val": 540,
+    "test": 540,
+    "features": [
+      "vib_rms",
+      "vib_peak",
+      "crest_factor",
+      "n_impulses",
+      "sound_energy",
+      "dur_above_thresh"
+    ],
+    "seed": 42
+  },
+  "dt_ref_depth5": {
+    "accuracy": 0.9926,
+    "precision_macro": 0.9928,
+    "recall_macro": 0.9926,
+    "f1_macro": 0.9926,
+    "false_alarm_rate": 0.0222,
+    "confusion_matrix": [
+      [
+        176,
+        4,
+        0
+      ],
+      [
+        0,
+        180,
+        0
+      ],
+      [
+        0,
+        0,
+        180
+      ]
+    ],
+    "per_class": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 0.9778,
+        "f1": 0.9888
+      },
+      "frappe": {
+        "precision": 0.9783,
+        "recall": 1.0,
+        "f1": 0.989
+      },
+      "effraction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "rf_cloud_50x10": {
+    "accuracy": 0.9981,
+    "precision_macro": 0.9982,
+    "recall_macro": 0.9981,
+    "f1_macro": 0.9981,
+    "false_alarm_rate": 0.0,
+    "confusion_matrix": [
+      [
+        180,
+        0,
+        0
+      ],
+      [
+        0,
+        179,
+        1
+      ],
+      [
+        0,
+        0,
+        180
+      ]
+    ],
+    "per_class": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "frappe": {
+        "precision": 1.0,
+        "recall": 0.9944,
+        "f1": 0.9972
+      },
+      "effraction": {
+        "precision": 0.9945,
+        "recall": 1.0,
+        "f1": 0.9972
+      }
+    }
+  },
+  "rf_edge_8x6": {
+    "accuracy": 0.9981,
+    "precision_macro": 0.9982,
+    "recall_macro": 0.9981,
+    "f1_macro": 0.9981,
+    "false_alarm_rate": 0.0056,
+    "confusion_matrix": [
+      [
+        179,
+        1,
+        0
+      ],
+      [
+        0,
+        180,
+        0
+      ],
+      [
+        0,
+        0,
+        180
+      ]
+    ],
+    "per_class": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 0.9944,
+        "f1": 0.9972
+      },
+      "frappe": {
+        "precision": 0.9945,
+        "recall": 1.0,
+        "f1": 0.9972
+      },
+      "effraction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "compression": {
+    "f1_loss": 0.0,
+    "header_bytes": 11909,
+    "header_kb": 11.63
+  }
+}

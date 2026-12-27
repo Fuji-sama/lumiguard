@@ -1,6 +1,7 @@
 user edge
 topic write m2i2a/equipe04/edge/capteurs
 topic write m2i2a/equipe04/edge/evenements
+topic write m2i2a/equipe04/edge/statut
 topic read m2i2a/equipe04/fog/commande/#
 topic read m2i2a/equipe04/edge/commande/#
 

@@ -1,0 +1,39 @@
+===== PREUVE 5.1 - base de donnees =====
+
+== 1. Services
+NAME                   IMAGE                COMMAND                  SERVICE    CREATED          STATUS          PORTS
+lumiguard-api-1        lumiguard-api        "uvicorn main:app --…"   api        11 minutes ago   Up 3 minutes    0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+lumiguard-fog_sync-1   lumiguard-fog_sync   "python -u fog_sqlit…"   fog_sync   11 minutes ago   Up 11 minutes   
+
+== 2. Base locale du Fog (tampon)
+mesures    : total 1011 | pas encore envoyees 4
+evenements : total 15 | pas encore envoyes 0
+derniers evenements (ts, type, niveau, source) :
+   (1798325840523, 'gaz', 'haut', 'edge')
+   (1798325839898, 'frappe', 'info', 'edge')
+   (1798325751935, 'gaz', 'haut', 'edge')
+   (1798325751298, 'frappe', 'info', 'edge')
+   (1798325365290, 'reconnu', 'info', 'fog')
+
+== 3. Base du Cloud (apres synchronisation)
+mesures    : total 1007
+evenements : total 15
+derniers evenements (ts, type, niveau, source) :
+   (1798325840523, 'gaz', 'haut', 'edge')
+   (1798325839898, 'frappe', 'info', 'edge')
+   (1798325751935, 'gaz', 'haut', 'edge')
+   (1798325751298, 'frappe', 'info', 'edge')
+   (1798325365290, 'reconnu', 'info', 'fog')
+
+== 4. Journal de la synchronisation Fog -> Cloud
+fog_sync-1  | [SYNC] 10 mesures
+fog_sync-1  | [DB] Evenement: frappe (sim-1798325839898)
+fog_sync-1  | [DB] Evenement: gaz (sim-1798325840523)
+fog_sync-1  | [SYNC] 10 mesures
+fog_sync-1  | [SYNC] 2 evenements
+fog_sync-1  | [SYNC] 10 mesures
+fog_sync-1  | [SYNC] 10 mesures
+fog_sync-1  | [SYNC] 10 mesures
+
+== 5. API : derniers evenements
+[{"id":"sim-1798325840523","ts":1798325840523,"type":"gaz","niveau":"haut","source":"edge","detail":"{\"id\": \"sim-1798325840523\", \"ts\": 1798325840523, \"type\": \"gaz\", \"niveau\": \"haut\"}"},{"id":"sim-1798325839898","ts":1798325839898,"type":"frappe","niveau":"info","source":"edge","detail":"{\"id\": \"sim-1798325839898\", \"ts\": 1798325839898, \"type\": \"frappe\", \"niveau\": \"info\"}"},{"id":"sim-1798325751935","ts":1798325751935,"type":"gaz","niveau":"haut","source":"edge","detail":"{\"id\": \"sim-1798325751935\", \"ts\": 1798325751935, \"type\": \"gaz\", \"niveau\": \"haut\"}"}]

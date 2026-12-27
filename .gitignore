@@ -35,3 +35,8 @@ dist/
 Thumbs.db
 .vscode/
 .idea/
+
+# Node-RED secrets and packages
+03_Simulation/fog/nodered/.config*
+03_Simulation/fog/nodered/flows_cred.json
+node_modules/
